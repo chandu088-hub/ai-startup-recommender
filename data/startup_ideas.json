@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1",
+    "title": "AI-Based Rural Healthcare Platform",
+    "description": "A mobile AI platform that assists rural clinics with diagnosis support using low-cost devices and cloud-based ML models."
+  },
+  {
+    "id": "2",
+    "title": "Climate Risk Analytics for Farmers",
+    "description": "An AI-powered platform that predicts crop failure risks using satellite data and weather forecasting models."
+  },
+  {
+    "id": "3",
+    "title": "Smart EV Charging Optimization",
+    "description": "An AI system that optimizes electric vehicle charging schedules based on grid demand and pricing."
+  },
+  {
+    "id": "4",
+    "title": "AI Resume Screening SaaS",
+    "description": "A SaaS platform that uses NLP to rank and analyze job applicants automatically."
+  },
+  {
+    "id": "5",
+    "title": "AI Waste Management System",
+    "description": "A computer vision system that detects waste types and optimizes recycling operations in urban areas."
+  }
+]
